@@ -1,0 +1,11 @@
+version_manifest.json
+api_config/endpoints.json
+api_config/content_sources.json
+data/quran/manifest.json
+data/quran/surah_001.json
+data/hadith/manifest.json
+data/dua/manifest.json
+data/radio/stations.json
+data/settings/zakat_nisab_config.json
+data/settings/ad_config.json
+data/settings/feature_flags.json
